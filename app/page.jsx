@@ -482,6 +482,8 @@ export default function Page() {
             transition={{ duration: 2, repeat: Infinity }}
           >
             Powered by OpenAI GPT-4 • Built for Content Creators 🚀
+             As the OPEN API key isn't set you will not get any output. 
+            To use this app clone the repo and set you own API key and then run it. 
           </motion.p>
         </motion.div>
       </motion.div>
